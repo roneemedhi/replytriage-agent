@@ -1,0 +1,12 @@
+{
+  "name": "replytriage-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Classifies campaign replies, drafts human-approved responses, books meetings and updates the CRM.",
+  "scripts": {
+    "test": "node tests/logic.test.mjs",
+    "build": "node -e \"console.log('static app, no build step, publish folder as-is')\"",
+    "serve": "python3 -m http.server 8802"
+  }
+}
