@@ -2,7 +2,9 @@
 
 Classifies campaign replies, drafts human-approved responses, books meetings and updates the CRM.
 
-- Proposed live URL (not published yet): https://replytriage.productbyronee.me
+🚀 **Live Interactive Demo:** [Launch App](https://replytriage.productbyronee.me)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
+
 - Proposed repo: `roneemedhi/replytriage-agent` (not created yet)
 - Buyer: B2B SaaS founders and agencies
 - Pricing: $499 / 14-day pilot, then $999/mo managed
