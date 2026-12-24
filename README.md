@@ -20,4 +20,4 @@ Classifies campaign replies, drafts human-approved responses, books meetings and
 ## Publish (only after Ronee approval)
 Create public repo `roneemedhi/replytriage-agent`, push this folder, deploy Cloudflare Workers static assets with the included `wrangler.jsonc` (custom domain `replytriage.productbyronee.me`), verify title, footer, demo and `/health.json` in a fresh tab.
 
-Footer: © Ronee Medhi · productbyronee.me · LinkedIn
+© Ronee Medhi · [productbyronee.m](https://productbyronee.me) · [LinkedIn](https://www.linkedin.com/in/roneemedhi)
