@@ -9,6 +9,8 @@ A simulated demo for outbound B2B teams. Paste a campaign reply and it is classi
 
 ![B2B Reply Triage Agent home screen, labelled simulated demo and enquiry only, with the pilot offer below the hero](docs/preview-desktop.jpg)
 
+![Phone preview](docs/preview-phone.jpg)
+
 ## Who it is for
 
 B2B SaaS founders and agencies running outbound campaigns, where the bottleneck is no longer sending, it is reading every reply and deciding what happens next.
