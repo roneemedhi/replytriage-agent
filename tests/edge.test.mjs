@@ -1,0 +1,20 @@
+import assert from "node:assert";
+import { clampNumber, capText, classifyReply, sanitizeEnquiries } from "../src/logic.js";
+assert.equal(clampNumber(-50), 0); assert.equal(clampNumber(2000000), 1000000);
+assert.equal(clampNumber(NaN), 0); assert.equal(clampNumber(Infinity), 0);
+assert.equal(capText("x".repeat(20000)).text.length, 10000);
+assert.equal(capText("x".repeat(20000)).limited, true);
+assert.equal(capText(null).text, "");
+assert.equal(classifyReply("").label, "Needs human review");
+assert.ok(classifyReply("   ").notes.join(" ").includes("empty"));
+assert.equal(classifyReply(null).label, "Needs human review");
+assert.equal(classifyReply(42).label, "Needs human review");
+// Opt-out wins even when mixed with interest or objection words
+assert.equal(classifyReply("Interested but unsubscribe me").label, "Opt-out");
+assert.equal(classifyReply("stop, what is the price?").label, "Opt-out");
+assert.equal(classifyReply("Yes, interested. Can we do a call Tuesday?").label, "Interested");
+assert.equal(classifyReply("x".repeat(20000)).notes.length >= 1, true);
+assert.deepEqual(sanitizeEnquiries("nope"), []);
+assert.deepEqual(sanitizeEnquiries([null, {name:1,message:"x".repeat(5000)}])[0].message.length, 2000);
+assert.equal(sanitizeEnquiries(Array(500).fill({name:"A",email:"a@b.co",message:"hi"})).length, 100);
+console.log("replytriage-agent edge tests passed");

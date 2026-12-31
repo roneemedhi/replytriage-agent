@@ -33,6 +33,8 @@ B2B SaaS founders and agencies running outbound campaigns, where the bottleneck 
 
 Simulated demo, enquiry only. No payments, no live messaging, no inbox connection and no CRM writes. The classifier in this demo is a small rule set in the browser, shown so you can judge the workflow, and the pilot offer on the live page sets out the terms a real engagement would be measured on.
 
+Reply text in the demo is capped at 10,000 characters with a plain note, and an empty reply goes to human review instead of being guessed at. Light and dark themes both meet WCAG AA, the choice is saved, and the page works from 320px to 2560px with no overlap.
+
 ## Run locally
 
 ```bash
